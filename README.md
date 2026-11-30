@@ -85,7 +85,7 @@
 
 <table width="100%">
   <tr>
-    <td colspan="2" valign="top">
+    <td valign="top">
       <h2 align="center">Email Organizer 📬</h2>
       <p>
         Java application that retrieves and processes
@@ -103,8 +103,34 @@
         </a>
       </p>
     </td>
+  </tr>
+
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
+      <h2 align="center">Self-Care Planner 🌿</h2>
+      <p>
+        Full-stack web application for planning and tracking
+        hair care, skin care, makeup and nail care.
+        Features recurring routines, individual appointments,
+        reminders, care history and personalized hair schedules.
+      </p>
+      <p>
+        <strong>Tech Stack:</strong>
+        Java · Spring Boot · Angular · PostgreSQL · Docker · Cloudflare
+      </p>
+      <p align="center">
+        <a href="https://agenda-autocuidado.mayezer.com/">
+          <img src="https://img.shields.io/badge/Live_Website-Visit-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Self-Care Planner" />
+        </a>
+        <a href="https://github.com/Mayezer/self-care">
+          <img src="https://img.shields.io/badge/Source_Code-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Self-Care Planner source code" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td valign="top">
       <h2 align="center">Comercial Globo Vidraçaria 🏢</h2>
       <p>
         Web application for a glazing business,
@@ -118,28 +144,10 @@
       </p>
       <p align="center">
         <a href="https://comercial-globo-vidracaria-e-construcao.mayezer.com/">
-          <img src="https://img.shields.io/badge/Live_Website-Visit-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit live website" />
+          <img src="https://img.shields.io/badge/Live_Website-Visit-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Comercial Globo Vidraçaria" />
         </a>
         <a href="https://github.com/Mayezer/comercial-globo-vidracaria">
           <img src="https://img.shields.io/badge/Source_Code-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Globo Vidraçaria source code" />
-        </a>
-      </p>
-    </td>
-  </tr>
-    <td width="50%" valign="top">
-      <h2 align="center">Django REST API ⚙️</h2>
-      <p>
-        REST API for managing products, businesses,
-        social media promotions and customer reviews,
-        with CRUD operations and data validation.
-      </p>
-      <p>
-        <strong>Tech Stack:</strong>
-        Python · Django · Django REST Framework · SQLite
-      </p>
-      <p align="center">
-        <a href="https://github.com/Mayezer/django-rest-api">
-          <img src="https://img.shields.io/badge/Source_Code-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Django REST API source code" />
         </a>
       </p>
     </td>
