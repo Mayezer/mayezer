@@ -15,7 +15,7 @@
 <!-- Presentation -->
 ## Software Engineer Junior 📚
 <p>
-  - My dream is to become a benchmark in Java back-end development!
+  - My current focus is to become a benchmark in Java back-end development!
 </p>
 
 <!-- Dropdown -->
