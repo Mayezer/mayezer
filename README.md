@@ -116,6 +116,28 @@
 
   <tr>
     <td valign="top">
+      <h2 align="center">Streaming History 🎬</h2>
+      <p>
+        Local movie diary and recommendation app for recording viewings,
+        importing Netflix history and rating films.
+        Includes explainable recommendations, film statistics,
+        saved artwork, synopses and reviewed trailers,
+        with optional local model training.
+      </p>
+      <p>
+        <strong>Tech Stack</strong>
+        Java · Spring Boot · Angular · PostgreSQL · Python · scikit-learn · Docker
+      </p>
+      <p align="center">
+        <a href="https://github.com/Mayezer/streaming_history">
+          <img src="https://img.shields.io/badge/Source_Code-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Streaming History source code" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td valign="top">
       <h2 align="center">Self-Care Planner 🌿</h2>
       <p>
         Full-stack web application for planning and tracking
@@ -128,9 +150,6 @@
         Java · Spring Boot · Angular · PostgreSQL · Docker · Cloudflare
       </p>
       <p align="center">
-        <a href="https://agenda-autocuidado.mayezer.com/">
-          <img src="https://img.shields.io/badge/Live_Website-Visit-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Self-Care Planner" />
-        </a>
         <a href="https://github.com/Mayezer/self-care">
           <img src="https://img.shields.io/badge/Source_Code-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Self-Care Planner source code" />
         </a>
